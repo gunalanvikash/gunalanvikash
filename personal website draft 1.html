@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vikash Gunalan | Mechanical & Hardware Engineering</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --border: #1f2736;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 1.4rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #061019;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    section {
+      padding: 2.25rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .meta {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-pill {
+      font-size: 0.84rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+    }
+
+    footer {
+      padding-top: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="tag">Purdue Mechanical Engineering &bull; Dec 2027</span>
+      <h1>Vikash Gunalan</h1>
+      <p class="subtitle">
+        Mechanical and hardware engineering student focused on electric vehicle battery systems, manufacturing automation, thermal management, and robotics.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/gunalanvikash" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:your.email@purdue.edu">Contact</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Tesla</h3>
+            <span class="meta">Spring 2027</span>
+          </div>
+          <div class="meta">Manufacturing Equipment Engineering Co-op (Plastics)</div>
+          <p>Incoming equipment engineering co-op supporting high-volume plastics manufacturing systems in Fremont, CA.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>SpaceX</h3>
+            <span class="meta">Summer 2027</span>
+          </div>
+          <div class="meta">Operations Engineering Co-op (Supercomputers)</div>
+          <p>Incoming operations engineering co-op supporting large-scale compute infrastructure and hardware deployment in Memphis, TN.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Rivian</h3>
+            <span class="meta">Jan – Aug 2026</span>
+          </div>
+          <div class="meta">Battery Mechanical Engineering Co-op</div>
+          <p>Designed CATIA/3DEXPERIENCE alignment and coupon-welding fixtures for R2 battery interconnect validation, led thermal barrier automation through CapEx approval, and co-invented two internal disclosures.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Globus Medical</h3>
+            <span class="meta">Summer 2024</span>
+          </div>
+          <div class="meta">CNC Manufacturing Intern</div>
+          <p>Operated multi-axis Swiss and Lathe CNC machines, built MasterCAM toolpaths, and dialed in tolerances on titanium and stainless steel medical implants.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects & Research</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Battery Thermal Runaway Test Rig</h3>
+            <span class="meta">Purdue Research</span>
+          </div>
+          <p>Designed a prismatic cell thermal propagation test rig paired with a MATLAB/ANSYS thermal model to benchmark aerogel, polymer, and metallic barrier materials.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>2D Self-Balancing Robot & ASIC</h3>
+            <span class="meta">STARS Design Track</span>
+          </div>
+          <p>Developed SystemVerilog RTL and PID control loops verified on FPGA, designed a custom KiCAD PCB, and taped out an ASIC. Awarded Most Innovative Project.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Semiconductor Packaging Thermal Analysis</h3>
+            <span class="meta">Purdue MTEC / SCALE</span>
+          </div>
+          <p>Modeled steady-state heat transfer in ANSYS Mechanical for thermal interface materials (TIMs) and submerged liquid cooling architectures.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Competitive Robotics & Autonomy</h3>
+            <span class="meta">BattleBots & VEX</span>
+          </div>
+          <p>Designed, machined, and iterated mechanical drivetrains, weapon assemblies, and embedded control systems across high school and collegiate robotics competitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tools & Technical Stack</h2>
+      <div class="skills-wrap">
+        <span class="skill-pill">CATIA V5 / 3DEXPERIENCE</span>
+        <span class="skill-pill">SolidWorks</span>
+        <span class="skill-pill">Creo</span>
+        <span class="skill-pill">GD&T & DFM</span>
+        <span class="skill-pill">ANSYS Mechanical</span>
+        <span class="skill-pill">MasterCAM</span>
+        <span class="skill-pill">KiCAD</span>
+        <span class="skill-pill">SystemVerilog / FPGA</span>
+        <span class="skill-pill">MATLAB & Simulink</span>
+        <span class="skill-pill">Python (Pandas / SQL)</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Vikash Gunalan &bull; Built with HTML & CSS</p>
+    </footer>
+  </div>
+</body>
+</html>
